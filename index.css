@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+}
+
+body{
+    height: 100vh;
+    background:linear-gradient(135deg,#ff2e93,#7b2ff7,#1fa2ff,#ff9f1c);
+    background-size:300% 300%;
+
+    animation:bg 7s ease infinite;
+    
+    padding: 20px;
+    padding-top: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+    align-items: center;
+    /* justify-content: center; */
+
+    font-family:Quicksand,sans-serif;
+
+}
+
+ @keyframes bg{ 
+        0%,100%{background-position:0 50%}
+        50%{background-position:100% 50%}};
+h1{
+    
+    text-align: center;
+    font-size: xx-large;
+    font-style: cursive;
+    
+}
+
+p{
+    text-align: center;
+    font-size: large;
+}
+
+button{
+    padding: 1%;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: large;
+    border: 1px solid black;
+    border-radius: 999px;
+    overflow: hidden;
+    color: #d6006e;
+    background:#fff;
+}
